@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Employee - Submit Ticket</title>
+<link rel="stylesheet" href="employee-style.css">
+</head>
+<body>
+
+<div class="container">
+  <div class="card">
+    <h2>Submit Ticket</h2>
+
+    <form>
+      <div class="form-group">
+        <label>Subject</label>
+        <input type="text" id="subject" placeholder="Enter subject">
+      </div>
+
+      <div class="form-group">
+        <label>Your Name</label>
+        <input type="text" id="name" placeholder="Enter your name">
+      </div>
+
+      <div class="form-group">
+        <label>Department</label>
+        <select id="department">
+          <option disabled selected>Select department</option>
+          <option>IT</option>
+          <option>HR</option>
+          <option>Finance</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>Priority</label>
+        <select id="priority">
+          <option value="">Select Priority</option>
+          <option value="Critical">Critical</option>
+          <option value="High">High</option>
+          <option value="Medium">Medium</option>
+          <option value="Low">Low</option>
+        </select>
+      </div>
+
+      <button type="button" onclick="addTicket()">Submit Ticket</button>
+    </form>
+  </div>
+</div>
+
+<script src="../shared/data.js"></script>
+<script src="employee-script.js"></script>
+</body>
+</html>
